@@ -15,7 +15,14 @@
     {
       "name": "Natraa",
       "image": null,
-      "tracks": []
+      "tracks": [
+        {
+          "name": "Closer",
+          "id": 108887266430254,
+          "image": null,
+          "speed": 0.4348
+        }
+      ]
     }
   ],
   "dances": [],
@@ -23,5 +30,5 @@
   "shop": {},
   "donation": [],
   "staffRemove": [],
-  "updatedAt": "2026-12-12T12:14:41.503Z"
+  "updatedAt": "2026-12-12T12:15:27.310Z"
 }
