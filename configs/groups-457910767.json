@@ -1,0 +1,26 @@
+{
+  "v": 1,
+  "roles": {
+    "OWNER": [],
+    "CO.OWNER": [],
+    "DEVELOPER": [
+      {
+        "id": 4301640122,
+        "name": "Qliphoth666"
+      }
+    ],
+    "ADMIN": [],
+    "MODERATOR": [],
+    "DJ": [],
+    "LEAD DANCE": [],
+    "VVIP": [],
+    "VIP": []
+  },
+  "music": [],
+  "dances": [],
+  "emotes": [],
+  "shop": {},
+  "donation": [],
+  "staffRemove": [],
+  "updatedAt": "2026-12-12T17:42:45.614Z"
+}
