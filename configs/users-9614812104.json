@@ -1,0 +1,34 @@
+{
+  "v": 1,
+  "roles": {
+    "OWNER": [],
+    "CO.OWNER": [],
+    "DEVELOPER": [],
+    "ADMIN": [],
+    "MODERATOR": [],
+    "DJ": [],
+    "LEAD DANCE": [],
+    "VVIP": [],
+    "VIP": []
+  },
+  "music": [
+    {
+      "name": "Natraa",
+      "image": null,
+      "tracks": [
+        {
+          "name": "Payphone",
+          "id": 121952600230450,
+          "image": null,
+          "speed": 1
+        }
+      ]
+    }
+  ],
+  "dances": [],
+  "emotes": [],
+  "shop": {},
+  "donation": [],
+  "staffRemove": [],
+  "updatedAt": "2026-12-12T11:06:43.652Z"
+}
