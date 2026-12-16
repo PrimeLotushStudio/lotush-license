@@ -20,7 +20,20 @@
   "dances": [],
   "emotes": [],
   "shop": {},
-  "donation": [],
+  "donation": [
+    {
+      "robux": 15,
+      "product": 3746686777
+    },
+    {
+      "robux": 50,
+      "product": 3746686872
+    },
+    {
+      "robux": 100,
+      "product": 3746687082
+    }
+  ],
   "staffRemove": [],
-  "updatedAt": "2026-12-16T09:30:47.276Z"
+  "updatedAt": "2026-12-16T09:42:32.123Z"
 }
