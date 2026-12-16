@@ -177,8 +177,10 @@
       "note": "discord:1417802641861513287 hadiah"
     },
     "LTS-CQCH-CBPY": {
-      "used": false,
-      "created": "2026-12-15T14:14:48.087Z",
+      "used": true,
+      "id": 9405635103,
+      "type": "users",
+      "at": "2026-12-16T09:24:43.803Z",
       "note": "discord:1133973644620615690 hadiah"
     }
   }
