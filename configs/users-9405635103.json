@@ -1,0 +1,26 @@
+{
+  "v": 1,
+  "roles": {
+    "OWNER": [
+      {
+        "id": 9405635103,
+        "name": "Senss001"
+      }
+    ],
+    "CO.OWNER": [],
+    "DEVELOPER": [],
+    "ADMIN": [],
+    "MODERATOR": [],
+    "DJ": [],
+    "LEAD DANCE": [],
+    "VVIP": [],
+    "VIP": []
+  },
+  "music": [],
+  "dances": [],
+  "emotes": [],
+  "shop": {},
+  "donation": [],
+  "staffRemove": [],
+  "updatedAt": "2026-12-16T09:30:47.276Z"
+}
